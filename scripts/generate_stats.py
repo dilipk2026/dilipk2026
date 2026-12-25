@@ -1,4 +1,5 @@
-"""Generate dual-theme (dark & light) self-hosted GitHub analytics & recent activity SVGs."""
+"""Generate dual-theme (dark & light) self-hosted GitHub analytics, recent activity,
+domain radar/rhythm, and daily rotating quote SVGs using only Python stdlib."""
 
 import html
 import json
@@ -32,6 +33,30 @@ LANG_COLORS_LIGHT = {
     "TypeScript": "#1D4ED8",
     "Shell": "#16A34A",
 }
+
+DOMAIN_MAP = {
+    "pocket-media": "Android",
+    "vibeflowapp": "Android",
+    "pocketmedia": "Android",
+    "rent": "Web & PWA",
+    "musictodo": "Web & PWA",
+    "resume-and-bio-data-maker": "Web & PWA",
+    "it-support-toolkit": "IT Automation",
+    "project": "IT Automation",
+}
+
+QUOTES = [
+    ("Simplicity is the soul of efficiency.", "Austin Freeman"),
+    ("First, solve the problem. Then, write the code.", "John Johnson"),
+    ("Make it work, make it right, make it fast.", "Kent Beck"),
+    ("Programs must be written for people to read.", "Harold Abelson"),
+    ("Code. Automate. Build. Repeat.", "Dileep Kumar"),
+    ("Small consistent commits build remarkable projects.", "Developer Ethos"),
+    ("Good software is a joy to use offline and online.", "Local-First Mindset"),
+    ("Automate the boring stuff so you can build the interesting stuff.", "Engineering Principle"),
+    ("Clean architecture keeps tomorrow's ideas easy to ship.", "Software Craft"),
+    ("Every great tool started as a tiny script solving a real need.", "Open Source Spirit"),
+]
 
 THEMES = {
     "dark": {
@@ -117,6 +142,18 @@ def fmt_date(iso: str) -> str:
         return iso[:10]
 
 
+def classify_domain(repo: dict) -> str:
+    name = (repo.get("name") or "").lower()
+    if name in DOMAIN_MAP:
+        return DOMAIN_MAP[name]
+    lang = (repo.get("language") or "").lower()
+    if lang in ("kotlin", "java"):
+        return "Android"
+    if lang in ("batchfile", "powershell", "shell"):
+        return "IT Automation"
+    return "Web & PWA"
+
+
 def render_stats_svg(theme_name: str, data: dict) -> str:
     t = THEMES[theme_name]
     langs_map = t["langs"]
@@ -170,7 +207,6 @@ def render_stats_svg(theme_name: str, data: dict) -> str:
   </defs>
 
   <rect x="4" y="4" width="1192" height="242" rx="20" fill="url(#bg-{theme_name})" stroke="url(#border-{theme_name})" stroke-width="1.6"/>
-
   <circle cx="38" cy="36" r="4.5" fill="{t["k3"]}">
     <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
   </circle>
@@ -205,14 +241,12 @@ def render_stats_svg(theme_name: str, data: dict) -> str:
   </g>
 
   <line x1="552" y1="74" x2="552" y2="224" stroke="{t["divider"]}" stroke-width="1.2"/>
-
   <text x="{bar_x}" y="74" font-family="Fira Code, monospace" font-size="11.5" letter-spacing="1.2" fill="{t["text"]}">TOP LANGUAGES (ALL PUBLIC REPOS)</text>
   <rect x="{bar_x}" y="82" width="{bar_w}" height="14" rx="7" fill="{t["track"]}"/>
   <g clip-path="url(#barClip-{theme_name})">
     {"".join(bar_segments)}
   </g>
   {"".join(legend_items)}
-
   <text x="{bar_x}" y="223" font-family="Fira Code, monospace" font-size="10.5" fill="{t["muted"]}">SOURCE: GITHUB REST API • SELF-HOSTED VIA GITHUB ACTIONS</text>
 </svg>
 '''
@@ -230,8 +264,8 @@ def render_activity_svg(theme_name: str, recent_repos: list[dict], updated: str)
         pushed = fmt_date(r.get("pushed_at", ""))
         has_pages = bool(r.get("has_pages"))
         desc = (r.get("description") or "No description yet.").strip()
-        if len(desc) > 68:
-            desc = desc[:65].rstrip() + "..."
+        if len(desc) > 64:
+            desc = desc[:61].rstrip() + "..."
         badge = ""
         if has_pages:
             badge = (
@@ -251,7 +285,7 @@ def render_activity_svg(theme_name: str, recent_repos: list[dict], updated: str)
         if i < 4:
             rows.append(f'<line x1="36" y1="{ry + 14}" x2="1164" y2="{ry + 14}" stroke="{t["divider"]}" stroke-width="0.9"/>')
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="Recent Repository Activity for {html.escape(USERNAME)} ({theme_name})">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264" role="img" aria-label="Recent Repository Activity ({theme_name})">
   <defs>
     <linearGradient id="abg-{theme_name}" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="{t["bg1"]}"/>
@@ -262,7 +296,6 @@ def render_activity_svg(theme_name: str, recent_repos: list[dict], updated: str)
       <stop offset="100%" stop-color="{t["b1"]}" stop-opacity="0.7"/>
     </linearGradient>
   </defs>
-
   <rect x="4" y="4" width="1192" height="256" rx="20" fill="url(#abg-{theme_name})" stroke="url(#aborder-{theme_name})" stroke-width="1.6"/>
   <circle cx="38" cy="34" r="4.5" fill="{t["b1"]}">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
@@ -270,8 +303,122 @@ def render_activity_svg(theme_name: str, recent_repos: list[dict], updated: str)
   <text x="54" y="39" font-family="Fira Code, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="{t["title"]}">RECENT REPOSITORY PULSE</text>
   <text x="1164" y="39" text-anchor="end" font-family="Fira Code, monospace" font-size="11" fill="{t["muted"]}">UPDATED: {html.escape(updated)}</text>
   <line x1="30" y1="52" x2="1170" y2="52" stroke="{t["divider"]}" stroke-width="1.2"/>
-
   {"".join(rows)}
+</svg>
+'''
+
+
+def render_radar_svg(theme_name: str, domain_bytes: dict, repo_sizes: list[tuple[str, int, str]], updated: str) -> str:
+    t = THEMES[theme_name]
+    langs_map = t["langs"]
+    total = sum(domain_bytes.values()) or 1
+    domain_colors = {
+        "Android": t["k1"],
+        "Web & PWA": t["k2"],
+        "IT Automation": t["k3"],
+    }
+
+    # Left: Domain Balance horizontal bars
+    d_rows = []
+    for idx, dname in enumerate(["Android", "Web & PWA", "IT Automation"]):
+        val = domain_bytes.get(dname, 0)
+        pct = (val / total) * 100
+        bw = max(6.0, (val / total) * 390)
+        y = 92 + idx * 54
+        c = domain_colors[dname]
+        d_rows.append(
+            f'<g>'
+            f'<text x="38" y="{y}" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700" fill="{t["text"]}">{dname}</text>'
+            f'<text x="428" y="{y}" text-anchor="end" font-family="Fira Code, monospace" font-size="12" fill="{c}">{pct:.1f}% ({fmt_bytes(val)})</text>'
+            f'<rect x="38" y="{y + 10}" width="390" height="12" rx="6" fill="{t["track"]}"/>'
+            f'<rect x="38" y="{y + 10}" width="{bw:.1f}" height="12" rx="6" fill="{c}">'
+            f'<animate attributeName="width" from="0" to="{bw:.1f}" dur="1.4s" fill="freeze"/>'
+            f'</rect>'
+            f'</g>'
+        )
+
+    # Right: Repository size comparison vertical columns
+    max_sz = max((s for _, s, _ in repo_sizes), default=1) or 1
+    bars = []
+    chart_base_y = 204
+    max_h = 104
+    col_w = 58
+    gap = 20
+    start_x = 524
+    for i, (rname, sz, lang) in enumerate(repo_sizes[:8]):
+        bh = max(8.0, (sz / max_sz) * max_h)
+        bx = start_x + i * (col_w + gap)
+        by = chart_base_y - bh
+        color = langs_map.get(lang, t["k1"])
+        short = rname if len(rname) <= 9 else rname[:8] + "…"
+        bars.append(
+            f'<g>'
+            f'<rect x="{bx}" y="{by:.1f}" width="{col_w}" height="{bh:.1f}" rx="6" fill="{color}" fill-opacity="0.88">'
+            f'<animate attributeName="height" from="0" to="{bh:.1f}" dur="1.2s" fill="freeze"/>'
+            f'<animate attributeName="y" from="{chart_base_y}" to="{by:.1f}" dur="1.2s" fill="freeze"/>'
+            f'</rect>'
+            f'<text x="{bx + col_w / 2:.1f}" y="{by - 6:.1f}" text-anchor="middle" font-family="Fira Code, monospace" font-size="9.5" fill="{t["sub"]}">{fmt_bytes(sz)}</text>'
+            f'<text x="{bx + col_w / 2:.1f}" y="{chart_base_y + 18}" text-anchor="middle" font-family="Fira Code, monospace" font-size="9.5" fill="{t["muted"]}">{html.escape(short)}</text>'
+            f'</g>'
+        )
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Domain Radar and Repository Size Comparison ({theme_name})">
+  <defs>
+    <linearGradient id="rbg-{theme_name}" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="{t["bg1"]}"/>
+      <stop offset="100%" stop-color="{t["bg3"]}"/>
+    </linearGradient>
+    <linearGradient id="rborder-{theme_name}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{t["b3"]}" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="{t["b1"]}" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="{t["b2"]}" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="1192" height="242" rx="20" fill="url(#rbg-{theme_name})" stroke="url(#rborder-{theme_name})" stroke-width="1.6"/>
+  <circle cx="38" cy="34" r="4.5" fill="{t["k2"]}">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="39" font-family="Fira Code, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="{t["title"]}">DOMAIN BALANCE &amp; REPO CODEBASE RADAR</text>
+  <text x="1164" y="39" text-anchor="end" font-family="Fira Code, monospace" font-size="11" fill="{t["muted"]}">UPDATED: {html.escape(updated)}</text>
+  <line x1="30" y1="54" x2="1170" y2="54" stroke="{t["divider"]}" stroke-width="1.2"/>
+
+  {"".join(d_rows)}
+  <line x1="478" y1="70" x2="478" y2="226" stroke="{t["divider"]}" stroke-width="1.2"/>
+  <text x="524" y="76" font-family="Fira Code, monospace" font-size="11.5" letter-spacing="1.2" fill="{t["text"]}">CODE VOLUME BY REPOSITORY</text>
+  <line x1="510" y1="{chart_base_y}" x2="1164" y2="{chart_base_y}" stroke="{t["divider"]}" stroke-width="1.2"/>
+  {"".join(bars)}
+</svg>
+'''
+
+
+def render_quote_svg(theme_name: str, quote: str, author: str, latest_repo: str, updated: str) -> str:
+    t = THEMES[theme_name]
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="Daily Developer Quote and Currently Building ({theme_name})">
+  <defs>
+    <linearGradient id="qbg-{theme_name}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{t["bg1"]}"/>
+      <stop offset="50%" stop-color="{t["bg2"]}"/>
+      <stop offset="100%" stop-color="{t["bg3"]}"/>
+    </linearGradient>
+    <linearGradient id="qborder-{theme_name}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{t["b1"]}" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="{t["b2"]}" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="{t["b3"]}" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="1192" height="120" rx="18" fill="url(#qbg-{theme_name})" stroke="url(#qborder-{theme_name})" stroke-width="1.5"/>
+  <rect x="26" y="24" width="4" height="80" rx="2" fill="{t["b1"]}"/>
+  <text x="48" y="46" font-family="Fira Code, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="{t["title"]}">DAILY DEV QUOTE</text>
+  <text x="48" y="76" font-family="Segoe UI, system-ui, sans-serif" font-size="19" font-style="italic" font-weight="600" fill="{t["text"]}">“{html.escape(quote)}”</text>
+  <text x="48" y="100" font-family="Fira Code, monospace" font-size="12" fill="{t["sub"]}">— {html.escape(author)}</text>
+
+  <rect x="858" y="26" width="310" height="76" rx="14" fill="{t["card_bg"]}" fill-opacity="{t["card_op"]}" stroke="{t["b2"]}" stroke-opacity="0.4"/>
+  <circle cx="882" cy="48" r="4" fill="{t["k3"]}">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="896" y="52" font-family="Fira Code, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="{t["k3"]}">CURRENTLY BUILDING</text>
+  <text x="880" y="78" font-family="Fira Code, monospace" font-size="14.5" font-weight="700" fill="{t["text"]}">{html.escape(latest_repo)}</text>
+  <text x="1152" y="94" text-anchor="end" font-family="Fira Code, monospace" font-size="9.5" fill="{t["muted"]}">{html.escape(updated[:10])}</text>
 </svg>
 '''
 
@@ -284,15 +431,24 @@ def main() -> None:
     code_repos = [r for r in non_fork if r.get("name", "").lower() != USERNAME.lower()]
 
     lang_totals: dict[str, int] = {}
+    domain_bytes: dict[str, int] = {"Android": 0, "Web & PWA": 0, "IT Automation": 0}
+    repo_sizes: list[tuple[str, int, str]] = []
+
     for r in code_repos:
         langs = api_get(r["languages_url"])
+        r_total = sum(int(b) for b in langs.values())
         for lang, b in langs.items():
             lang_totals[lang] = lang_totals.get(lang, 0) + int(b)
+        dom = classify_domain(r)
+        domain_bytes[dom] = domain_bytes.get(dom, 0) + r_total
+        repo_sizes.append((r.get("name", ""), r_total, r.get("language") or "Docs"))
 
+    repo_sizes.sort(key=lambda x: x[1], reverse=True)
     total_bytes = sum(lang_totals.values()) or 1
     top_langs = sorted(lang_totals.items(), key=lambda x: x[1], reverse=True)[:6]
     created_raw = user.get("created_at", "")
-    updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    now = datetime.now(timezone.utc)
+    updated = now.strftime("%Y-%m-%d %H:%M UTC")
 
     data = {
         "public_repos": user.get("public_repos", len(non_fork)),
@@ -306,6 +462,8 @@ def main() -> None:
     }
 
     recent = sorted(code_repos, key=lambda r: r.get("pushed_at", ""), reverse=True)[:5]
+    latest_repo = recent[0].get("name", "dilipk2026") if recent else "dilipk2026"
+    quote, author = QUOTES[now.timetuple().tm_yday % len(QUOTES)]
 
     os.makedirs("dist", exist_ok=True)
     outputs = {
@@ -313,6 +471,10 @@ def main() -> None:
         "github-live-stats-light.svg": render_stats_svg("light", data),
         "github-activity.svg": render_activity_svg("dark", recent, updated),
         "github-activity-light.svg": render_activity_svg("light", recent, updated),
+        "github-radar.svg": render_radar_svg("dark", domain_bytes, repo_sizes, updated),
+        "github-radar-light.svg": render_radar_svg("light", domain_bytes, repo_sizes, updated),
+        "github-quote.svg": render_quote_svg("dark", quote, author, latest_repo, updated),
+        "github-quote-light.svg": render_quote_svg("light", quote, author, latest_repo, updated),
     }
     for fname, content in outputs.items():
         path = os.path.join("dist", fname)

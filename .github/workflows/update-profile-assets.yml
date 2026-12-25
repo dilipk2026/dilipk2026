@@ -47,3 +47,9 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Optional: WakaTime weekly coding stats (requires free WAKATIME_API_KEY repo secret)
+      # - name: Update WakaTime coding stats in README
+      #   uses: athul/waka-readme@master
+      #   with:
+      #     WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}

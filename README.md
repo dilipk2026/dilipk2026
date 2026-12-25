@@ -31,13 +31,26 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=dilipk2026&label=PROFILE+VIEWS&color=7B2FF7&labelColor=0B1120&style=for-the-badge" alt="Profile Views" />
   &nbsp;
-  <a href="https://github.com/dilipk2026?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-8%20PUBLIC-0284C7?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" alt="8 Public Repositories" />
+  <a href="https://dilipk2026.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-INTERACTIVE%20SITE-0284C7?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" alt="Interactive Portfolio Website" />
   </a>
   &nbsp;
-  <a href="https://github.com/dilipk2026">
-    <img src="https://img.shields.io/badge/THEME-AUTO%20DARK%20%2F%20LIGHT-059669?style=for-the-badge&labelColor=0B1120" alt="Auto Dark and Light Theme" />
+  <a href="https://github.com/dilipk2026?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-8%20PUBLIC-059669?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" alt="8 Public Repositories" />
   </a>
+  &nbsp;
+  <a href="https://github.com/dilipk2026/dilipk2026/issues/new?title=Hey+Dileep!+%F0%9F%91%8B&body=Thanks+for+stopping+by+my+profile!+Feel+free+to+say+hi+or+share+feedback.">
+    <img src="https://img.shields.io/badge/GUESTBOOK-SAY%20HI-DB2777?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" alt="Say Hi in Guestbook" />
+  </a>
+</p>
+
+<!-- DAILY QUOTE & CURRENTLY BUILDING (AUTO DARK/LIGHT) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-quote.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-quote-light.svg" />
+    <img src="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-quote.svg" alt="Daily developer quote and currently building repo" width="100%" />
+  </picture>
 </p>
 
 <!-- QUICK JUMP NAVIGATION -->
@@ -115,6 +128,16 @@ Hey there! I'm **Dileep Kumar** — a builder crafting practical, local-first to
       <source media="(prefers-color-scheme: light)" srcset="./assets/projects/pocketmedia-java-light.svg" />
       <img src="./assets/projects/pocketmedia-java.svg" alt="PocketMedia — Java 17 Android Media Server v2.0.0" width="49%" />
     </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/dilipk2026/Pocket-Media/releases">
+    <img src="https://img.shields.io/badge/APK%20Releases-Pocket--Media-7C3AED?style=for-the-badge&labelColor=0B1120&logo=android&logoColor=white" alt="Pocket-Media APK Releases" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/dilipk2026/VibeFlowApp/releases">
+    <img src="https://img.shields.io/badge/APK%20Releases-VibeFlowApp-DB2777?style=for-the-badge&labelColor=0B1120&logo=android&logoColor=white" alt="VibeFlowApp APK Releases" />
   </a>
 </p>
 
@@ -242,6 +265,14 @@ Hey there! I'm **Dileep Kumar** — a builder crafting practical, local-first to
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-radar.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-radar-light.svg" />
+    <img src="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-radar.svg" alt="Domain balance and repository codebase radar" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-activity.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-activity-light.svg" />
     <img src="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-activity.svg" alt="Recent repository pulse for dilipk2026" width="100%" />
@@ -274,11 +305,19 @@ Hey there! I'm **Dileep Kumar** — a builder crafting practical, local-first to
   </picture>
 </p>
 
-## 🌐 Connect With Me
+## 🌐 Connect & Guestbook
 
 <p align="center">
   <a href="https://github.com/dilipk2026">
     <img src="https://img.shields.io/badge/FOLLOW%20ON%20GITHUB-@dilipk2026-181717?style=for-the-badge&logo=github&logoColor=00F7FF" alt="Follow dilipk2026 on GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://dilipk2026.github.io/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-dilipk2026.github.io-0284C7?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" alt="Visit Interactive Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/dilipk2026/dilipk2026/issues/new?title=Hey+Dileep!+%F0%9F%91%8B&body=Drop+a+message+in+my+guestbook!">
+    <img src="https://img.shields.io/badge/GUESTBOOK-LEAVE%20A%20NOTE-7C3AED?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" alt="Leave a Note in Guestbook" />
   </a>
 </p>
 
