@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 280" width="600" height="280" role="img" aria-label="Dileep Kumar 3D animated holographic logo (Light theme)">
+  <defs>
+    <radialGradient id="bgGlowL" cx="50%" cy="50%" r="46%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.16"/>
+      <stop offset="48%" stop-color="#7C3AED" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floorGlowL" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#0284C7" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFaceL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="leftFaceL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="rightFaceL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#DB2777"/>
+    </linearGradient>
+    <linearGradient id="ringCyanL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="ringPurpleL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.12"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.18"/>
+    </linearGradient>
+    <style>
+      .float-slow { animation: floatY 4.4s ease-in-out infinite; transform-origin: 300px 132px; }
+      .pulse-node { animation: pulseNode 2.4s ease-in-out infinite; }
+      .drift-a { animation: driftA 5s ease-in-out infinite; }
+      .drift-b { animation: driftB 6.2s ease-in-out infinite; }
+      @keyframes floatY { 0%, 100% { transform: translateY(-6px); } 50% { transform: translateY(8px); } }
+      @keyframes pulseNode { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes driftA { 0%, 100% { transform: translate(0px, 0px); opacity: 0.4; } 50% { transform: translate(6px, -10px); opacity: 0.9; } }
+      @keyframes driftB { 0%, 100% { transform: translate(0px, 0px); opacity: 0.85; } 50% { transform: translate(-8px, -12px); opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <ellipse cx="300" cy="134" rx="220" ry="118" fill="url(#bgGlowL)"/>
+
+  <ellipse cx="300" cy="242" rx="108" ry="18" fill="url(#floorGlowL)">
+    <animate attributeName="rx" values="108;86;108" dur="4.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0.4;0.7" dur="4.4s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="300" cy="242" rx="64" ry="8" fill="none" stroke="#4F46E5" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="6 6">
+    <animate attributeName="rx" values="52;74;52" dur="4.4s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <circle class="drift-a" cx="152" cy="84" r="2.8" fill="#0284C7"/>
+  <circle class="drift-b" cx="454" cy="76" r="3" fill="#7C3AED"/>
+  <circle class="drift-a" cx="192" cy="198" r="2.2" fill="#2563EB"/>
+  <circle class="drift-b" cx="418" cy="192" r="2.4" fill="#0891B2"/>
+  <circle class="drift-a" cx="122" cy="150" r="2" fill="#9333EA"/>
+  <circle class="drift-b" cx="482" cy="156" r="2.2" fill="#0284C7"/>
+
+  <g transform="translate(300 132)">
+    <g transform="rotate(-24)">
+      <ellipse cx="0" cy="0" rx="136" ry="44" fill="none" stroke="url(#ringCyanL)" stroke-width="2.2" stroke-dasharray="180 65 90 45">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+    <g transform="rotate(28)">
+      <ellipse cx="0" cy="0" rx="124" ry="40" fill="none" stroke="url(#ringPurpleL)" stroke-width="1.9" stroke-dasharray="130 50 75 55">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+  </g>
+
+  <g class="float-slow">
+    <polygon points="300,52 368,91 368,171 300,210 232,171 232,91" fill="none" stroke="#4F46E5" stroke-opacity="0.32" stroke-width="1.3" stroke-dasharray="8 5"/>
+    <polygon points="300,64 358,98 300,132 242,98" fill="url(#topFaceL)" stroke="#FFFFFF" stroke-width="1.6"/>
+    <polygon points="242,98 300,132 300,200 242,166" fill="url(#leftFaceL)" stroke="#FFFFFF" stroke-width="1.6"/>
+    <polygon points="358,98 300,132 300,200 358,166" fill="url(#rightFaceL)" stroke="#FFFFFF" stroke-width="1.6"/>
+    <path d="M300,74 L348,102 L300,126 L252,102 Z" fill="#FFFFFF" fill-opacity="0.24"/>
+    <line x1="300" y1="132" x2="300" y2="200" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.6"/>
+
+    <polygon points="300,98 320,132 300,166 280,132" fill="#FFFFFF" fill-opacity="0.92" stroke="#4F46E5" stroke-width="2.2">
+      <animate attributeName="stroke" values="#0284C7;#7C3AED;#2563EB;#0284C7" dur="4s" repeatCount="indefinite"/>
+    </polygon>
+    <text x="300" y="139" text-anchor="middle" font-family="'Segoe UI', 'Fira Code', monospace" font-size="22" font-weight="800" letter-spacing="1" fill="#1E293B">DK</text>
+
+    <circle class="pulse-node" cx="300" cy="64" r="3.4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.4"/>
+    <circle class="pulse-node" cx="358" cy="98" r="2.8" fill="#0284C7"/>
+    <circle class="pulse-node" cx="242" cy="98" r="2.8" fill="#0284C7"/>
+    <circle class="pulse-node" cx="300" cy="200" r="3.2" fill="#7C3AED"/>
+    <circle class="pulse-node" cx="358" cy="166" r="2.5" fill="#DB2777"/>
+    <circle class="pulse-node" cx="242" cy="166" r="2.5" fill="#2563EB"/>
+  </g>
+
+  <g transform="translate(300 132)">
+    <g transform="rotate(-12)">
+      <circle r="4.2" fill="#0284C7">
+        <animateMotion dur="7s" repeatCount="indefinite" path="M -148,0 A 148,50 0 1,0 148,0 A 148,50 0 1,0 -148,0"/>
+      </circle>
+      <circle r="3" fill="#7C3AED">
+        <animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite" path="M -148,0 A 148,50 0 1,0 148,0 A 148,50 0 1,0 -148,0"/>
+      </circle>
+    </g>
+  </g>
+
+  <g stroke="#4F46E5" stroke-opacity="0.45" stroke-width="1.6" fill="none">
+    <path d="M 88,36 L 70,36 L 70,54"/>
+    <path d="M 512,36 L 530,36 L 530,54"/>
+    <path d="M 88,244 L 70,244 L 70,226"/>
+    <path d="M 512,244 L 530,244 L 530,226"/>
+  </g>
+
+  <text x="300" y="266" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="11.5" letter-spacing="4" fill="#475569">
+    DILEEP KUMAR  •  DILIPK2026
+  </text>
+</svg>

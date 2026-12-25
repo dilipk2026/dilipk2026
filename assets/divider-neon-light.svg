@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="img" aria-label="Animated divider (Light theme)">
+  <defs>
+    <linearGradient id="lineBaseL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#0284C7" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.8"/>
+      <stop offset="78%" stop-color="#0284C7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseBeamL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="20" x2="1180" y2="20" stroke="url(#lineBaseL)" stroke-width="1.6"/>
+  <rect x="-180" y="18.6" width="180" height="2.8" rx="1.4" fill="url(#pulseBeamL)">
+    <animate attributeName="x" values="-180;1200" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(600, 20)">
+    <polygon points="0,-9 9,0 0,9 -9,0" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.8">
+      <animate attributeName="stroke" values="#0284C7;#7C3AED;#0284C7" dur="3.6s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="0" cy="0" r="2.6" fill="#0284C7">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

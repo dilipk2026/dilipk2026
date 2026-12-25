@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Dileep Kumar Animated Cyber Wave Footer (Light theme)">
+  <defs>
+    <linearGradient id="waveBackL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C4B5FD" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#93C5FD" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#67E8F9" stop-opacity="0.7"/>
+    </linearGradient>
+    <linearGradient id="waveMidL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="waveFrontL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EEF2FF"/>
+      <stop offset="50%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#F3E8FF"/>
+    </linearGradient>
+    <linearGradient id="footerTextL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <clipPath id="footerClipL"><rect x="0" y="0" width="1200" height="170" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClipL)">
+    <path fill="url(#waveBackL)" d="M0,74 C220,18 420,124 640,68 C860,12 1040,104 1200,56 L1200,170 L0,170 Z">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,74 C220,18 420,124 640,68 C860,12 1040,104 1200,56 L1200,170 L0,170 Z;
+                M0,62 C240,118 440,22 660,78 C880,126 1040,28 1200,72 L1200,170 L0,170 Z;
+                M0,74 C220,18 420,124 640,68 C860,12 1040,104 1200,56 L1200,170 L0,170 Z"/>
+    </path>
+    <path fill="url(#waveMidL)" d="M0,88 C200,130 420,38 660,86 C900,134 1060,52 1200,90 L1200,170 L0,170 Z">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M0,88 C200,130 420,38 660,86 C900,134 1060,52 1200,90 L1200,170 L0,170 Z;
+                M0,98 C220,44 460,130 680,78 C900,32 1060,118 1200,80 L1200,170 L0,170 Z;
+                M0,88 C200,130 420,38 660,86 C900,134 1060,52 1200,90 L1200,170 L0,170 Z"/>
+    </path>
+    <path fill="url(#waveFrontL)" d="M0,106 C260,64 460,136 720,98 C940,66 1080,120 1200,98 L1200,170 L0,170 Z"/>
+
+    <circle cx="180" cy="140" r="2.4" fill="#0284C7">
+      <animate attributeName="cy" values="155;35" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.85;0" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="420" cy="150" r="2.2" fill="#7C3AED">
+      <animate attributeName="cy" values="160;28" dur="6.4s" begin="-2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" dur="6.4s" begin="-2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="790" cy="148" r="2.4" fill="#0891B2">
+      <animate attributeName="cy" values="158;32" dur="5.8s" begin="-1.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.85;0" dur="5.8s" begin="-1.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1020" cy="142" r="2.2" fill="#DB2777">
+      <animate attributeName="cy" values="156;38" dur="6.8s" begin="-3.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.8;0" dur="6.8s" begin="-3.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <text x="600" y="128" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="1.6" fill="url(#footerTextL)">
+      Code. Automate. Build. Repeat.
+    </text>
+    <text x="600" y="152" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11.5" letter-spacing="2.2" fill="#475569">
+      THANKS FOR VISITING  •  GITHUB.COM/DILIPK2026
+    </text>
+  </g>
+</svg>

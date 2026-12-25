@@ -1,21 +1,30 @@
 <div align="center">
 
-<!-- 3D ANIMATED HOLOGRAPHIC LOGO -->
-<img src="./assets/logo-3d.svg" alt="Dileep Kumar — 3D animated holographic cube logo with spinning gyroscope rings and DK monogram" width="54%" />
+<!-- 3D ANIMATED HOLOGRAPHIC LOGO (AUTO DARK/LIGHT) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-3d.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/logo-3d-light.svg" />
+  <img src="./assets/logo-3d.svg" alt="Dileep Kumar — 3D animated holographic cube logo with spinning gyroscope rings and DK monogram" width="54%" />
+</picture>
 
 <br/>
 
-<!-- FUTURISTIC 3D HERO BANNER -->
-<img src="./assets/hero-banner.svg" alt="Dileep Kumar — Futuristic 3D developer hero banner with neon grid, floating prisms, and terminal readout" width="100%" />
+<!-- FUTURISTIC 3D HERO BANNER (AUTO DARK/LIGHT) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-light.svg" />
+  <img src="./assets/hero-banner.svg" alt="Dileep Kumar — Futuristic 3D developer hero banner" width="100%" />
+</picture>
 
 <br/>
 
-<!-- ANIMATED TYPING SUBTITLE -->
+<!-- ANIMATED TYPING SUBTITLE (AUTO DARK/LIGHT) -->
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Android+App+Developer+(Java+%26+Kotlin)+%F0%9F%93%B1;Web+%26+PWA+Builder+(JS+%7C+HTML+%7C+CSS)+%F0%9F%92%BB;IT+Support+%26+Windows+Automation+%F0%9F%9B%A0%EF%B8%8F;Always+Learning+%26+Building+%F0%9F%9A%80"
-    alt="Animated typing introduction"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Android+App+Developer+(Java+%26+Kotlin)+%F0%9F%93%B1;Web+%26+PWA+Builder+(JS+%7C+HTML+%7C+CSS)+%F0%9F%92%BB;IT+Support+%26+Windows+Automation+%F0%9F%9B%A0%EF%B8%8F;Always+Learning+%26+Building+%F0%9F%9A%80" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4F46E5&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Android+App+Developer+(Java+%26+Kotlin)+%F0%9F%93%B1;Web+%26+PWA+Builder+(JS+%7C+HTML+%7C+CSS)+%F0%9F%92%BB;IT+Support+%26+Windows+Automation+%F0%9F%9B%A0%EF%B8%8F;Always+Learning+%26+Building+%F0%9F%9A%80" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=4F46E5&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Android+App+Developer+(Java+%26+Kotlin)+%F0%9F%93%B1;Web+%26+PWA+Builder+(JS+%7C+HTML+%7C+CSS)+%F0%9F%92%BB;IT+Support+%26+Windows+Automation+%F0%9F%9B%A0%EF%B8%8F;Always+Learning+%26+Building+%F0%9F%9A%80" alt="Animated typing introduction" />
+  </picture>
 </p>
 
 <!-- QUICK ACTION & METADATA BADGES -->
@@ -23,24 +32,42 @@
   <img src="https://komarev.com/ghpvc/?username=dilipk2026&label=PROFILE+VIEWS&color=7B2FF7&labelColor=0B1120&style=for-the-badge" alt="Profile Views" />
   &nbsp;
   <a href="https://github.com/dilipk2026?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-8%20PUBLIC-00F7FF?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" alt="8 Public Repositories" />
+    <img src="https://img.shields.io/badge/REPOSITORIES-8%20PUBLIC-0284C7?style=for-the-badge&labelColor=0B1120&logo=github&logoColor=white" alt="8 Public Repositories" />
   </a>
   &nbsp;
   <a href="https://github.com/dilipk2026">
-    <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLAB-10F5A0?style=for-the-badge&labelColor=0B1120" alt="Open to Collaboration" />
+    <img src="https://img.shields.io/badge/THEME-AUTO%20DARK%20%2F%20LIGHT-059669?style=for-the-badge&labelColor=0B1120" alt="Auto Dark and Light Theme" />
   </a>
+</p>
+
+<!-- QUICK JUMP NAVIGATION -->
+<p align="center">
+  <a href="#-engineering-domains"><b>Domains</b></a> &nbsp;•&nbsp;
+  <a href="#-about-me"><b>About</b></a> &nbsp;•&nbsp;
+  <a href="#-featured-projects-click-any-card-to-explore"><b>Projects</b></a> &nbsp;•&nbsp;
+  <a href="#%EF%B8%8F-tech-stack"><b>Tech Stack</b></a> &nbsp;•&nbsp;
+  <a href="#-live-github-analytics-self-hosted"><b>Analytics</b></a> &nbsp;•&nbsp;
+  <a href="#-contribution-activity"><b>Activity</b></a>
 </p>
 
 </div>
 
 <p align="center">
-  <img src="./assets/divider-neon.svg" alt="Animated neon divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-neon.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-neon-light.svg" />
+    <img src="./assets/divider-neon.svg" alt="Animated divider" width="100%" />
+  </picture>
 </p>
 
 ## ⚡ Engineering Domains
 
 <p align="center">
-  <img src="./assets/tech-matrix.svg" alt="Graphical capabilities dashboard: Android Apps, Web and PWAs, IT Automation" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-matrix.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tech-matrix-light.svg" />
+    <img src="./assets/tech-matrix.svg" alt="Graphical capabilities dashboard: Android Apps, Web and PWAs, IT Automation" width="100%" />
+  </picture>
 </p>
 
 ## 🚀 About Me
@@ -50,12 +77,16 @@ Hey there! I'm **Dileep Kumar** — a builder crafting practical, local-first to
 - 📱 **Android Engineering:** Building offline-first apps and local media/web servers with **Java 17**, **Kotlin 2.0+**, **Jetpack Compose**, **Material 3**, **Room**, and **Hilt**.
 - 💻 **Web & PWA Development:** Creating zero-dependency, responsive web apps with **Vanilla JavaScript (ES6+)**, **HTML5**, **CSS3**, **Service Workers**, **Web Audio API**, and **OCR / Google Sheets** integrations.
 - 🛠️ **IT Support & Automation:** Automating Windows 10/11 diagnostics, helpdesk workflows, and asset inventory with pure **Batch scripting (`.bat`)**.
-- 🎨 **Design Focus:** Enjoy building clean, modern, and practical graphical interfaces.
+- 🎨 **Design Focus:** Enjoy building clean, modern, and practical graphical interfaces that look great in both **Dark** and **Light** mode.
 - 🌱 **Always Growing:** Continuously refining architecture, security, and documentation across projects.
 - 🤝 **Open to Collaboration:** Always glad to connect on useful tools and creative ideas.
 
 <p align="center">
-  <img src="./assets/divider-neon.svg" alt="Animated neon divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-neon.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-neon-light.svg" />
+    <img src="./assets/divider-neon.svg" alt="Animated divider" width="100%" />
+  </picture>
 </p>
 
 ## 🌟 Featured Projects *(Click Any Card to Explore)*
@@ -63,68 +94,122 @@ Hey there! I'm **Dileep Kumar** — a builder crafting practical, local-first to
 ### 📱 Android Applications
 <p align="center">
   <a href="https://github.com/dilipk2026/Pocket-Media">
-    <img src="./assets/projects/pocket-media.svg" alt="Pocket-Media — Kotlin Jetpack Compose Android Server" width="49%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/pocket-media.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/pocket-media-light.svg" />
+      <img src="./assets/projects/pocket-media.svg" alt="Pocket-Media — Kotlin Jetpack Compose Android Server" width="49%" />
+    </picture>
   </a>
   <a href="https://github.com/dilipk2026/VibeFlowApp">
-    <img src="./assets/projects/vibeflow-app.svg" alt="VibeFlowApp — Offline Productivity, Audio and Mini-Games Android App" width="49%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/vibeflow-app.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/vibeflow-app-light.svg" />
+      <img src="./assets/projects/vibeflow-app.svg" alt="VibeFlowApp — Offline Productivity, Audio and Mini-Games Android App" width="49%" />
+    </picture>
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/dilipk2026/PocketMedia">
-    <img src="./assets/projects/pocketmedia-java.svg" alt="PocketMedia — Java 17 Android Media Server v2.0.0" width="49%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/pocketmedia-java.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/pocketmedia-java-light.svg" />
+      <img src="./assets/projects/pocketmedia-java.svg" alt="PocketMedia — Java 17 Android Media Server v2.0.0" width="49%" />
+    </picture>
   </a>
 </p>
 
-### 💻 Web Apps & PWAs *(Live Demos Enabled!)*
+### 💻 Web Apps & PWAs *(Live Demos Enabled)*
 <p align="center">
   <a href="https://dilipk2026.github.io/Rent/">
-    <img src="./assets/projects/rentpulse.svg" alt="RentPulse PRO — Smart Property and Electricity Management PWA" width="49%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/rentpulse.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/rentpulse-light.svg" />
+      <img src="./assets/projects/rentpulse.svg" alt="RentPulse PRO — Smart Property and Electricity Management PWA" width="49%" />
+    </picture>
   </a>
   <a href="https://dilipk2026.github.io/MusicToDo/">
-    <img src="./assets/projects/musictodo.svg" alt="MusicToDo — VibeFlow 3D Music Player and Todo Manager" width="49%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/musictodo.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/musictodo-light.svg" />
+      <img src="./assets/projects/musictodo.svg" alt="MusicToDo — VibeFlow 3D Music Player and Todo Manager" width="49%" />
+    </picture>
   </a>
 </p>
 <p align="center">
   <a href="https://dilipk2026.github.io/Resume-and-bio-data-maker/">
-    <img src="./assets/projects/craftprofile.svg" alt="CraftProfile Studio — Resume and Biodata Builder" width="49%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/craftprofile.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/craftprofile-light.svg" />
+      <img src="./assets/projects/craftprofile.svg" alt="CraftProfile Studio — Resume and Biodata Builder" width="49%" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
   <a href="https://dilipk2026.github.io/Rent/">
-    <img src="https://img.shields.io/badge/Live%20Demo-RentPulse%20PRO-10F5A0?style=for-the-badge&labelColor=0B1120&logo=pwa&logoColor=white" alt="RentPulse PRO Live Demo" />
+    <img src="https://img.shields.io/badge/Live%20Demo-RentPulse%20PRO-059669?style=for-the-badge&labelColor=0B1120&logo=pwa&logoColor=white" alt="RentPulse PRO Live Demo" />
   </a>
   &nbsp;
   <a href="https://dilipk2026.github.io/MusicToDo/">
-    <img src="https://img.shields.io/badge/Live%20Demo-MusicToDo-00F7FF?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" alt="MusicToDo Live Demo" />
+    <img src="https://img.shields.io/badge/Live%20Demo-MusicToDo-0284C7?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" alt="MusicToDo Live Demo" />
   </a>
   &nbsp;
   <a href="https://dilipk2026.github.io/Resume-and-bio-data-maker/">
-    <img src="https://img.shields.io/badge/Live%20Demo-CraftProfile%20Studio-38BDF8?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" alt="CraftProfile Studio Live Demo" />
+    <img src="https://img.shields.io/badge/Live%20Demo-CraftProfile%20Studio-2563EB?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" alt="CraftProfile Studio Live Demo" />
   </a>
 </p>
 
 ### 🛠️ IT Support & Windows Automation
 <p align="center">
   <a href="https://github.com/dilipk2026/IT-Support-Toolkit">
-    <img src="./assets/projects/it-toolkit.svg" alt="IT-Support-Toolkit — 112 Windows Batch Scripts" width="49%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/it-toolkit.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/it-toolkit-light.svg" />
+      <img src="./assets/projects/it-toolkit.svg" alt="IT-Support-Toolkit — 112 Windows Batch Scripts" width="49%" />
+    </picture>
   </a>
   <a href="https://github.com/dilipk2026/Project">
-    <img src="./assets/projects/it-asset-suite.svg" alt="IT Asset Inventory Suite" width="49%" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/it-asset-suite.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/projects/it-asset-suite-light.svg" />
+      <img src="./assets/projects/it-asset-suite.svg" alt="IT Asset Inventory Suite" width="49%" />
+    </picture>
   </a>
 </p>
 
+<details>
+  <summary><b>📂 Quick Repository Index (8 Public Projects)</b></summary>
+  <br/>
+
+| Repository | Category | Primary Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Pocket-Media** | Android Server | `Kotlin` · `Compose` · `Room` · `Hilt` | [Repo](https://github.com/dilipk2026/Pocket-Media) |
+| **VibeFlowApp** | Android App | `Java 17` · `Kotlin` · `Material 3` | [Repo](https://github.com/dilipk2026/VibeFlowApp) |
+| **PocketMedia** | Android Server (v2.0.0) | `Java 17` · `ExoPlayer` · `RBAC` | [Repo](https://github.com/dilipk2026/PocketMedia) |
+| **Rent** *(RentPulse PRO)* | Web / PWA | `JavaScript` · `Tesseract.js` · `Sheets` | [Repo](https://github.com/dilipk2026/Rent) · [Live](https://dilipk2026.github.io/Rent/) |
+| **MusicToDo** *(VibeFlow)* | Web App | `JavaScript` · `Web Audio API` · `CSS3` | [Repo](https://github.com/dilipk2026/MusicToDo) · [Live](https://dilipk2026.github.io/MusicToDo/) |
+| **Resume-and-bio-data-maker** | Web App | `JavaScript` · `HTML5` · `CSS3` | [Repo](https://github.com/dilipk2026/Resume-and-bio-data-maker) · [Live](https://dilipk2026.github.io/Resume-and-bio-data-maker/) |
+| **IT-Support-Toolkit** | IT Automation | `Batchfile` (112 scripts) | [Repo](https://github.com/dilipk2026/IT-Support-Toolkit) |
+| **Project** *(Asset Inventory)* | IT Automation | `Batchfile` · `HTML` | [Repo](https://github.com/dilipk2026/Project) |
+
+</details>
+
 <p align="center">
-  <img src="./assets/divider-neon.svg" alt="Animated neon divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-neon.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-neon-light.svg" />
+    <img src="./assets/divider-neon.svg" alt="Animated divider" width="100%" />
+  </picture>
 </p>
 
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,gradle,sqlite,js,html,css,vscode,git,github&theme=dark"
-    alt="Tech Stack Icons: Java, Kotlin, Android Studio, Gradle, SQLite, JavaScript, HTML, CSS, VS Code, Git, GitHub"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,kotlin,androidstudio,gradle,sqlite,js,html,css,vscode,git,github&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,kotlin,androidstudio,gradle,sqlite,js,html,css,vscode,git,github&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,kotlin,androidstudio,gradle,sqlite,js,html,css,vscode,git,github&theme=dark" alt="Tech Stack Icons" />
+  </picture>
 </p>
 
 <div align="center">
@@ -138,49 +223,55 @@ Hey there! I'm **Dileep Kumar** — a builder crafting practical, local-first to
 </div>
 
 <p align="center">
-  <img src="./assets/divider-neon.svg" alt="Animated neon divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-neon.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-neon-light.svg" />
+    <img src="./assets/divider-neon.svg" alt="Animated divider" width="100%" />
+  </picture>
 </p>
 
 ## 📊 Live GitHub Analytics *(Self-Hosted)*
 
 <p align="center">
-  <img
-    src="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-live-stats.svg"
-    alt="Self-hosted live GitHub stats and top languages breakdown for dilipk2026"
-    width="100%"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-live-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-live-stats-light.svg" />
+    <img src="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-live-stats.svg" alt="Self-hosted live GitHub stats and top languages breakdown for dilipk2026" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=dilipk2026&theme=tokyonight&hide_border=true&border_radius=14&background=0B1120&ring=00F7FF&fire=7B2FF7&currStreakLabel=00F7FF&sideLabels=cbd5e1&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8"
-    alt="GitHub Contribution Streak"
-    width="68%"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-activity.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-activity-light.svg" />
+    <img src="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-activity.svg" alt="Recent repository pulse for dilipk2026" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dilipk2026&theme=tokyonight&hide_border=true&border_radius=14&background=0B1120&ring=00F7FF&fire=7B2FF7&currStreakLabel=00F7FF&sideLabels=cbd5e1&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=dilipk2026&theme=default&hide_border=false&border_radius=14&background=FFFFFF&border=CBD5E1&ring=0284C7&fire=7C3AED&currStreakLabel=0284C7&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
+    <img src="https://streak-stats.demolab.com?user=dilipk2026&theme=default&hide_border=false&border_radius=14&background=FFFFFF&border=CBD5E1&ring=0284C7&fire=7C3AED&currStreakLabel=0284C7&sideLabels=475569&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" alt="GitHub Contribution Streak" width="68%" />
+  </picture>
 </p>
 
 ## 🐍 Contribution Activity
 
 <p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-contribution-grid-snake-dark.svg"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-contribution-grid-snake.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-contribution-grid-snake-dark.svg"
-      alt="GitHub Contribution Snake Animation"
-      width="100%"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="./assets/divider-neon.svg" alt="Animated neon divider" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-neon.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-neon-light.svg" />
+    <img src="./assets/divider-neon.svg" alt="Animated divider" width="100%" />
+  </picture>
 </p>
 
 ## 🌐 Connect With Me
@@ -193,7 +284,11 @@ Hey there! I'm **Dileep Kumar** — a builder crafting practical, local-first to
 
 <br/>
 
-<!-- ANIMATED 3D CYBER WAVE FOOTER -->
+<!-- ANIMATED 3D CYBER WAVE FOOTER (AUTO DARK/LIGHT) -->
 <p align="center">
-  <img src="./assets/footer-banner.svg" alt="Code. Automate. Build. Repeat. — Animated cyber wave footer" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-banner.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-banner-light.svg" />
+    <img src="./assets/footer-banner.svg" alt="Code. Automate. Build. Repeat. — Animated wave footer" width="100%" />
+  </picture>
 </p>

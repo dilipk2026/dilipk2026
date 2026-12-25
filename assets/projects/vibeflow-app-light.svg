@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 182" width="580" height="182" role="img" aria-label="VibeFlowApp (Light theme)">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#FAF5FF"/></linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#7C3AED"/><stop offset="100%" stop-color="#DB2777"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="576" height="178" rx="18" fill="url(#bg)" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="26" y="1" width="140" height="3.5" rx="1.75" fill="url(#accent)"/>
+  <circle cx="536" cy="30" r="4" fill="#DB2777"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/></circle>
+  <text x="524" y="34" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" fill="#BE185D">OFFLINE APP</text>
+  <g transform="translate(46, 52)">
+    <rect x="-20" y="-20" width="40" height="40" rx="12" fill="#F3E8FF" stroke="#7C3AED" stroke-opacity="0.4"/>
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#DB2777" stroke-width="1.8"/>
+    <path d="M 0,-7 L 0,0 L 5,3" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="80" y="48" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" fill="#0F172A">VibeFlowApp</text>
+  <text x="80" y="68" font-family="'Fira Code', monospace" font-size="11.5" font-weight="600" fill="#7C3AED">PRODUCTIVITY • AUDIO • MINI-GAMES</text>
+  <text x="26" y="102" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#334155">All-in-one offline Android app with Pomodoro timers, exact alarms,</text>
+  <text x="26" y="121" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#64748B">offline music player, canvas drawing &amp; neo-glassmorphic UI.</text>
+  <g transform="translate(26, 138)">
+    <rect x="0" y="0" width="76" height="24" rx="12" fill="#FFF7ED" stroke="#EA580C" stroke-opacity="0.45"/>
+    <text x="38" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" fill="#C2410C">Java 17</text>
+    <rect x="84" y="0" width="70" height="24" rx="12" fill="#F3E8FF" stroke="#7C3AED" stroke-opacity="0.45"/>
+    <text x="119" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" fill="#6D28D9">Kotlin</text>
+    <rect x="162" y="0" width="96" height="24" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-opacity="0.4"/>
+    <text x="210" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" font-weight="600" fill="#BE185D">Material 3</text>
+    <text x="528" y="16" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" font-weight="700" fill="#7C3AED">View Repo →</text>
+  </g>
+</svg>
