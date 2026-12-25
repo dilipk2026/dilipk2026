@@ -5,6 +5,7 @@ import html
 import json
 import os
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 USERNAME = os.environ.get("GITHUB_REPOSITORY_OWNER") or "dilipk2026"
@@ -328,7 +329,7 @@ def render_radar_svg(theme_name: str, domain_bytes: dict, repo_sizes: list[tuple
         c = domain_colors[dname]
         d_rows.append(
             f'<g>'
-            f'<text x="38" y="{y}" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700" fill="{t["text"]}">{dname}</text>'
+            f'<text x="38" y="{y}" font-family="Segoe UI, system-ui, sans-serif" font-size="14" font-weight="700" fill="{t["text"]}">{html.escape(dname)}</text>'
             f'<text x="428" y="{y}" text-anchor="end" font-family="Fira Code, monospace" font-size="12" fill="{c}">{pct:.1f}% ({fmt_bytes(val)})</text>'
             f'<rect x="38" y="{y + 10}" width="390" height="12" rx="6" fill="{t["track"]}"/>'
             f'<rect x="38" y="{y + 10}" width="{bw:.1f}" height="12" rx="6" fill="{c}">'
@@ -350,7 +351,7 @@ def render_radar_svg(theme_name: str, domain_bytes: dict, repo_sizes: list[tuple
         bx = start_x + i * (col_w + gap)
         by = chart_base_y - bh
         color = langs_map.get(lang, t["k1"])
-        short = rname if len(rname) <= 9 else rname[:8] + "…"
+        short = rname if len(rname) <= 9 else rname[:8] + ".."
         bars.append(
             f'<g>'
             f'<rect x="{bx}" y="{by:.1f}" width="{col_w}" height="{bh:.1f}" rx="6" fill="{color}" fill-opacity="0.88">'
@@ -477,10 +478,11 @@ def main() -> None:
         "github-quote-light.svg": render_quote_svg("light", quote, author, latest_repo, updated),
     }
     for fname, content in outputs.items():
+        ET.fromstring(content)
         path = os.path.join("dist", fname)
         with open(path, "w", encoding="utf-8") as f:
             f.write(content)
-        print(f"Wrote {path} ({len(content)} bytes)")
+        print(f"Wrote {path} ({len(content)} bytes, valid XML)")
 
 
 if __name__ == "__main__":
