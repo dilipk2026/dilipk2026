@@ -1,14 +1,9 @@
-name: Generate Snake Animation
+name: Update Profile Assets (Snake & Stats)
 
 on:
-  # Run automatically every 12 hours
   schedule:
     - cron: "0 */12 * * *"
-
-  # Allow manual trigger from the Actions tab
   workflow_dispatch:
-
-  # Run on every push to the main branch
   push:
     branches:
       - main
@@ -16,12 +11,19 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-output-branch
+  cancel-in-progress: false
+
 jobs:
-  generate:
+  build-and-publish:
     runs-on: ubuntu-latest
     timeout-minutes: 10
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate GitHub contribution snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -32,11 +34,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Push snake SVGs to output branch
+      - name: Generate self-hosted live stats SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+        run: python3 scripts/generate_stats.py
+
+      - name: Publish all SVGs atomically to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
-          keep_files: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
