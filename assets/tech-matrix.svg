@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Engineering Capabilities Dashboard: Android, Web and PWA, IT Automation">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#130D2E"/>
+    </linearGradient>
+
+    <linearGradient id="c1Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="c2Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B2FF7"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="c3Grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10F5A0"/>
+      <stop offset="100%" stop-color="#00F7FF"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- CARD 1: ANDROID APPS -->
+  <g transform="translate(12, 16)">
+    <rect x="0" y="0" width="376" height="216" rx="18" fill="url(#panelBg)" stroke="#00F7FF" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect x="20" y="0" width="120" height="3" rx="1.5" fill="url(#c1Grad)" filter="url(#softGlow)"/>
+
+    <!-- Mini 3D Icon -->
+    <g transform="translate(46, 50)">
+      <circle cx="0" cy="0" r="24" fill="#00F7FF" fill-opacity="0.1" stroke="#00F7FF" stroke-opacity="0.45" stroke-width="1.2">
+        <animate attributeName="r" values="22;25;22" dur="3.4s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="-10" y="-14" width="20" height="28" rx="4" fill="none" stroke="#00F7FF" stroke-width="2"/>
+      <circle cx="0" cy="9" r="1.8" fill="#00F7FF"/>
+      <line x1="-5" y1="-9" x2="5" y2="-9" stroke="#38BDF8" stroke-width="1.6"/>
+    </g>
+
+    <text x="84" y="45" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">Android Apps</text>
+    <text x="84" y="65" font-family="'Fira Code', monospace" font-size="11.5" fill="#00F7FF">OFFLINE-FIRST &amp; MEDIA SERVERS</text>
+
+    <text x="24" y="106" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#CBD5E1">Java 17 • Kotlin 2.0+ • Jetpack Compose</text>
+    <text x="24" y="128" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8">Material 3 • Room SQLite • Hilt • ExoPlayer</text>
+
+    <!-- Progress / Activity Bar -->
+    <text x="24" y="164" font-family="'Fira Code', monospace" font-size="11" fill="#94A3B8">3 PUBLIC REPOS</text>
+    <text x="352" y="164" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#00F7FF">Pocket-Media • VibeFlowApp</text>
+    <rect x="24" y="176" width="328" height="8" rx="4" fill="#1E293B"/>
+    <rect x="24" y="176" width="268" height="8" rx="4" fill="url(#c1Grad)">
+      <animate attributeName="width" values="180;280;250;268" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="352" cy="198" r="2.5" fill="#00F7FF" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="201" font-family="'Fira Code', monospace" font-size="10.5" fill="#64748B">MODULE 01 // MOBILE CORE</text>
+  </g>
+
+  <!-- CARD 2: WEB & PWAS -->
+  <g transform="translate(412, 16)">
+    <rect x="0" y="0" width="376" height="216" rx="18" fill="url(#panelBg)" stroke="#7B2FF7" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="20" y="0" width="120" height="3" rx="1.5" fill="url(#c2Grad)" filter="url(#softGlow)"/>
+
+    <!-- Mini 3D Icon -->
+    <g transform="translate(46, 50)">
+      <circle cx="0" cy="0" r="24" fill="#7B2FF7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.5" stroke-width="1.2">
+        <animate attributeName="r" values="22;25;22" dur="3.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="0" r="13" fill="none" stroke="#C084FC" stroke-width="1.8"/>
+      <ellipse cx="0" cy="0" rx="6" ry="13" fill="none" stroke="#EC4899" stroke-width="1.4"/>
+      <line x1="-13" y1="0" x2="13" y2="0" stroke="#C084FC" stroke-width="1.4"/>
+    </g>
+
+    <text x="84" y="45" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">Web &amp; PWAs</text>
+    <text x="84" y="65" font-family="'Fira Code', monospace" font-size="11.5" fill="#C084FC">ZERO-BUILD &amp; LOCAL-FIRST APPS</text>
+
+    <text x="24" y="106" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#CBD5E1">JavaScript (ES6+) • HTML5 • CSS3</text>
+    <text x="24" y="128" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8">PWA • Web Audio • Tesseract OCR • Sheets</text>
+
+    <!-- Progress / Activity Bar -->
+    <text x="24" y="164" font-family="'Fira Code', monospace" font-size="11" fill="#94A3B8">3 PUBLIC REPOS</text>
+    <text x="352" y="164" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#C084FC">Rent • MusicToDo • CraftProfile</text>
+    <rect x="24" y="176" width="328" height="8" rx="4" fill="#1E293B"/>
+    <rect x="24" y="176" width="292" height="8" rx="4" fill="url(#c2Grad)">
+      <animate attributeName="width" values="200;304;265;292" dur="5.4s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="352" cy="198" r="2.5" fill="#EC4899" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="201" font-family="'Fira Code', monospace" font-size="10.5" fill="#64748B">MODULE 02 // WEB INTERFACE</text>
+  </g>
+
+  <!-- CARD 3: IT AUTOMATION -->
+  <g transform="translate(812, 16)">
+    <rect x="0" y="0" width="376" height="216" rx="18" fill="url(#panelBg)" stroke="#10F5A0" stroke-opacity="0.45" stroke-width="1.4"/>
+    <rect x="20" y="0" width="120" height="3" rx="1.5" fill="url(#c3Grad)" filter="url(#softGlow)"/>
+
+    <!-- Mini 3D Icon -->
+    <g transform="translate(46, 50)">
+      <circle cx="0" cy="0" r="24" fill="#10F5A0" fill-opacity="0.1" stroke="#10F5A0" stroke-opacity="0.45" stroke-width="1.2">
+        <animate attributeName="r" values="22;25;22" dur="3.1s" repeatCount="indefinite"/>
+      </circle>
+      <rect x="-14" y="-11" width="28" height="22" rx="3.5" fill="none" stroke="#10F5A0" stroke-width="1.8"/>
+      <path d="M -8,-4 L -2,1 L -8,5" fill="none" stroke="#00F7FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="2" y1="5" x2="9" y2="5" stroke="#10F5A0" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <text x="84" y="45" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">IT Automation</text>
+    <text x="84" y="65" font-family="'Fira Code', monospace" font-size="11.5" fill="#10F5A0">WINDOWS 10/11 &amp; HELPDESK OPS</text>
+
+    <text x="24" y="106" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#CBD5E1">Pure Batch (.bat) • 112+ Support Scripts</text>
+    <text x="24" y="128" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8">AD • M365 • Diagnostics • Asset Inventory</text>
+
+    <!-- Progress / Activity Bar -->
+    <text x="24" y="164" font-family="'Fira Code', monospace" font-size="11" fill="#94A3B8">2 PUBLIC REPOS</text>
+    <text x="352" y="164" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#10F5A0">IT-Support-Toolkit • Suite</text>
+    <rect x="24" y="176" width="328" height="8" rx="4" fill="#1E293B"/>
+    <rect x="24" y="176" width="232" height="8" rx="4" fill="url(#c3Grad)">
+      <animate attributeName="width" values="150;246;210;232" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="352" cy="198" r="2.5" fill="#10F5A0" filter="url(#softGlow)">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="24" y="201" font-family="'Fira Code', monospace" font-size="10.5" fill="#64748B">MODULE 03 // SYSTEMS OPS</text>
+  </g>
+</svg>

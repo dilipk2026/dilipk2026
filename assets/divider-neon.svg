@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="img" aria-label="Animated neon divider">
+  <defs>
+    <linearGradient id="lineBase" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#00F7FF" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#7B2FF7" stop-opacity="0.9"/>
+      <stop offset="78%" stop-color="#00F7FF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#00F7FF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="pulseBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="beamGlow" x="-30%" y="-200%" width="160%" height="500%">
+      <feGaussianBlur stdDeviation="2.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <line x1="20" y1="20" x2="1180" y2="20" stroke="url(#lineBase)" stroke-width="1.6"/>
+  <rect x="-180" y="18.6" width="180" height="2.8" rx="1.4" fill="url(#pulseBeam)" filter="url(#beamGlow)">
+    <animate attributeName="x" values="-180;1200" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center Diamond Core -->
+  <g transform="translate(600, 20)" filter="url(#beamGlow)">
+    <polygon points="0,-9 9,0 0,9 -9,0" fill="#0B1120" stroke="#00F7FF" stroke-width="1.6">
+      <animate attributeName="stroke" values="#00F7FF;#A855F7;#00F7FF" dur="3.6s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="0" cy="0" r="2.6" fill="#FFFFFF">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

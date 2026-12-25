@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="Dileep Kumar Animated Cyber Wave Footer">
+  <defs>
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B2FF7" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#2563EB" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#00F7FF" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="waveMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#7B2FF7" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#140D33"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+
+    <linearGradient id="footerText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F7FF"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="170" rx="18"/>
+    </clipPath>
+
+    <filter id="fglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <!-- Ambient top waves -->
+    <path fill="url(#waveBack)" d="M0,74 C220,18 420,124 640,68 C860,12 1040,104 1200,56 L1200,170 L0,170 Z">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0,74 C220,18 420,124 640,68 C860,12 1040,104 1200,56 L1200,170 L0,170 Z;
+                M0,62 C240,118 440,22 660,78 C880,126 1040,28 1200,72 L1200,170 L0,170 Z;
+                M0,74 C220,18 420,124 640,68 C860,12 1040,104 1200,56 L1200,170 L0,170 Z"/>
+    </path>
+
+    <path fill="url(#waveMid)" d="M0,88 C200,130 420,38 660,86 C900,134 1060,52 1200,90 L1200,170 L0,170 Z">
+      <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
+        values="M0,88 C200,130 420,38 660,86 C900,134 1060,52 1200,90 L1200,170 L0,170 Z;
+                M0,98 C220,44 460,130 680,78 C900,32 1060,118 1200,80 L1200,170 L0,170 Z;
+                M0,88 C200,130 420,38 660,86 C900,134 1060,52 1200,90 L1200,170 L0,170 Z"/>
+    </path>
+
+    <path fill="url(#waveFront)" d="M0,106 C260,64 460,136 720,98 C940,66 1080,120 1200,98 L1200,170 L0,170 Z"/>
+
+    <!-- Floating Glowing Sparks -->
+    <circle cx="180" cy="140" r="2.2" fill="#00F7FF" filter="url(#fglow)">
+      <animate attributeName="cy" values="155;35" dur="5.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="5.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="420" cy="150" r="2" fill="#C084FC" filter="url(#fglow)">
+      <animate attributeName="cy" values="160;28" dur="6.4s" begin="-2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="6.4s" begin="-2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="790" cy="148" r="2.4" fill="#00F7FF" filter="url(#fglow)">
+      <animate attributeName="cy" values="158;32" dur="5.8s" begin="-1.3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;0" dur="5.8s" begin="-1.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1020" cy="142" r="2" fill="#EC4899" filter="url(#fglow)">
+      <animate attributeName="cy" values="156;38" dur="6.8s" begin="-3.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.9;0" dur="6.8s" begin="-3.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Footer Tagline -->
+    <text x="600" y="128" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800" letter-spacing="1.6" fill="url(#footerText)" filter="url(#fglow)">
+      Code. Automate. Build. Repeat.
+    </text>
+    <text x="600" y="152" text-anchor="middle" font-family="'Fira Code', monospace" font-size="11.5" letter-spacing="2.2" fill="#94A3B8">
+      THANKS FOR VISITING  •  GITHUB.COM/DILIPK2026
+    </text>
+  </g>
+</svg>
