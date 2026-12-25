@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 182" width="580" height="182" role="img" aria-label="IT Asset Inventory Suite — System and Asset Inventory Collector">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#141C2B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10F5A0"/>
+      <stop offset="100%" stop-color="#7B2FF7"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="576" height="178" rx="18" fill="url(#bg)" stroke="#64748B" stroke-opacity="0.55" stroke-width="1.4"/>
+  <rect x="26" y="1" width="140" height="3" rx="1.5" fill="url(#accent)" filter="url(#glow)"/>
+  <text x="536" y="34" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#94A3B8">IT DEPT</text>
+
+  <g transform="translate(46, 52)">
+    <rect x="-20" y="-20" width="40" height="40" rx="12" fill="#10F5A0" fill-opacity="0.1" stroke="#10F5A0" stroke-opacity="0.4"/>
+    <rect x="-10" y="-9" width="20" height="18" rx="2.5" fill="none" stroke="#10F5A0" stroke-width="1.8"/>
+    <line x1="-10" y1="-3" x2="10" y2="-3" stroke="#00F7FF" stroke-width="1.4"/>
+    <line x1="-3" y1="-3" x2="-3" y2="9" stroke="#10F5A0" stroke-width="1.4"/>
+  </g>
+
+  <text x="80" y="48" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">IT Asset Inventory</text>
+  <text x="80" y="68" font-family="'Fira Code', monospace" font-size="11.5" fill="#6EE7B7">PROJECT • SYSTEM COLLECTOR SUITE</text>
+
+  <text x="26" y="102" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#CBD5E1">Windows Batch asset &amp; system inventory collector scripts paired</text>
+  <text x="26" y="121" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8">with an interactive 3D HTML documentation guide.</text>
+
+  <g transform="translate(26, 138)">
+    <rect x="0" y="0" width="66" height="24" rx="12" fill="#0F172A" stroke="#10F5A0" stroke-opacity="0.55"/>
+    <text x="33" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#6EE7B7">Batch</text>
+    <rect x="74" y="0" width="66" height="24" rx="12" fill="#0F172A" stroke="#7B2FF7" stroke-opacity="0.6"/>
+    <text x="107" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#DDD6FE">HTML</text>
+    <text x="528" y="16" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#6EE7B7">View Repo →</text>
+  </g>
+</svg>

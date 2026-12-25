@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 182" width="580" height="182" role="img" aria-label="PocketMedia — Java 17 Android Media Server v2.0.0">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#1E1629"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="576" height="178" rx="18" fill="url(#bg)" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.4"/>
+  <rect x="26" y="1" width="140" height="3" rx="1.5" fill="url(#accent)" filter="url(#glow)"/>
+  <text x="536" y="34" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#FCD34D">v2.0.0 • JAVA</text>
+
+  <g transform="translate(46, 52)">
+    <rect x="-20" y="-20" width="40" height="40" rx="12" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <path d="M -10,-6 L 10,-6 M -10,0 L 10,0 M -10,6 L 4,6" stroke="#FCD34D" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <text x="80" y="48" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">PocketMedia</text>
+  <text x="80" y="68" font-family="'Fira Code', monospace" font-size="11.5" fill="#FBBF24">LOCAL MEDIA &amp; HOSTING PLATFORM</text>
+
+  <text x="26" y="102" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#CBD5E1">Java 17 edition with RBAC security, ZIP streaming, transactional</text>
+  <text x="26" y="121" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8">backups, ExoPlayer range requests &amp; 5 Material 3 section hubs.</text>
+
+  <g transform="translate(26, 138)">
+    <rect x="0" y="0" width="76" height="24" rx="12" fill="#1F172A" stroke="#ED8B00" stroke-opacity="0.7"/>
+    <text x="38" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#FDBA74">Java 17</text>
+    <rect x="84" y="0" width="88" height="24" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <text x="128" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#BAE6FD">ExoPlayer</text>
+    <rect x="180" y="0" width="60" height="24" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.5"/>
+    <text x="210" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#FDE68A">RBAC</text>
+    <text x="528" y="16" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#FBBF24">View Repo →</text>
+  </g>
+</svg>

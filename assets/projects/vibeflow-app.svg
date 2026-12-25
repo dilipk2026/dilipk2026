@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 182" width="580" height="182" role="img" aria-label="VibeFlowApp — Offline Productivity, Audio and Entertainment Android App">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#190E33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7B2FF7"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="576" height="178" rx="18" fill="url(#bg)" stroke="#A855F7" stroke-opacity="0.52" stroke-width="1.4"/>
+  <rect x="26" y="1" width="140" height="3" rx="1.5" fill="url(#accent)" filter="url(#glow)"/>
+  <circle cx="536" cy="30" r="4" fill="#EC4899" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="524" y="34" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#F9A8D4">OFFLINE APP</text>
+
+  <!-- Icon -->
+  <g transform="translate(46, 52)">
+    <rect x="-20" y="-20" width="40" height="40" rx="12" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.5"/>
+    <circle cx="0" cy="0" r="11" fill="none" stroke="#EC4899" stroke-width="1.8"/>
+    <path d="M 0,-7 L 0,0 L 5,3" fill="none" stroke="#00F7FF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <text x="80" y="48" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">VibeFlowApp</text>
+  <text x="80" y="68" font-family="'Fira Code', monospace" font-size="11.5" fill="#C084FC">PRODUCTIVITY • AUDIO • MINI-GAMES</text>
+
+  <text x="26" y="102" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#CBD5E1">All-in-one offline Android app with Pomodoro timers, exact alarms,</text>
+  <text x="26" y="121" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8">offline music player, canvas drawing &amp; neo-glassmorphic UI.</text>
+
+  <g transform="translate(26, 138)">
+    <rect x="0" y="0" width="76" height="24" rx="12" fill="#1F172A" stroke="#ED8B00" stroke-opacity="0.7"/>
+    <text x="38" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#FDBA74">Java 17</text>
+    <rect x="84" y="0" width="70" height="24" rx="12" fill="#1E1B4B" stroke="#7F52FF" stroke-opacity="0.7"/>
+    <text x="119" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#DDD6FE">Kotlin</text>
+    <rect x="162" y="0" width="96" height="24" rx="12" fill="#0F172A" stroke="#EC4899" stroke-opacity="0.55"/>
+    <text x="210" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#FBCFE8">Material 3</text>
+    <text x="528" y="16" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#C084FC">View Repo →</text>
+  </g>
+</svg>

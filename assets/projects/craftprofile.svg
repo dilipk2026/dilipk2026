@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 182" width="580" height="182" role="img" aria-label="CraftProfile Studio — Resume and Marriage Biodata Builder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#171E36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#00F7FF"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="576" height="178" rx="18" fill="url(#bg)" stroke="#38BDF8" stroke-opacity="0.48" stroke-width="1.4"/>
+  <rect x="26" y="1" width="140" height="3" rx="1.5" fill="url(#accent)" filter="url(#glow)"/>
+  <circle cx="536" cy="30" r="4" fill="#38BDF8" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="524" y="34" text-anchor="end" font-family="'Fira Code', monospace" font-size="10.5" fill="#93C5FD">LIVE WEB</text>
+
+  <g transform="translate(46, 52)">
+    <rect x="-20" y="-20" width="40" height="40" rx="12" fill="#3B82F6" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <rect x="-9" y="-11" width="18" height="22" rx="2.5" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+    <line x1="-5" y1="-5" x2="5" y2="-5" stroke="#00F7FF" stroke-width="1.6"/>
+    <line x1="-5" y1="0" x2="5" y2="0" stroke="#93C5FD" stroke-width="1.4"/>
+    <line x1="-5" y1="5" x2="2" y2="5" stroke="#93C5FD" stroke-width="1.4"/>
+  </g>
+
+  <text x="80" y="48" font-family="'Segoe UI', system-ui, sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">CraftProfile Studio</text>
+  <text x="80" y="68" font-family="'Fira Code', monospace" font-size="11.5" fill="#60A5FA">RESUME &amp; BIODATA BUILDER</text>
+
+  <text x="26" y="102" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#CBD5E1">Client-side split-pane builder with live A4 preview, multi-page</text>
+  <text x="26" y="121" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8">overflow detection &amp; 1-click PDF / DOC / JSON export.</text>
+
+  <g transform="translate(26, 138)">
+    <rect x="0" y="0" width="66" height="24" rx="12" fill="#0F172A" stroke="#E34F26" stroke-opacity="0.6"/>
+    <text x="33" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#FDBA74">HTML5</text>
+    <rect x="74" y="0" width="66" height="24" rx="12" fill="#0F172A" stroke="#1572B6" stroke-opacity="0.7"/>
+    <text x="107" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#93C5FD">CSS3</text>
+    <rect x="148" y="0" width="84" height="24" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="190" y="16" text-anchor="middle" font-family="'Fira Code', monospace" font-size="10.5" fill="#BAE6FD">PDF / DOC</text>
+    <text x="528" y="16" text-anchor="end" font-family="'Fira Code', monospace" font-size="11" fill="#38BDF8">Launch / Repo →</text>
+  </g>
+</svg>

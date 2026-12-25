@@ -58,6 +58,66 @@ Hey there! I'm **Dileep Kumar** — a builder crafting practical, local-first to
   <img src="./assets/divider-neon.svg" alt="Animated neon divider" width="100%" />
 </p>
 
+## 🌟 Featured Projects *(Click Any Card to Explore)*
+
+### 📱 Android Applications
+<p align="center">
+  <a href="https://github.com/dilipk2026/Pocket-Media">
+    <img src="./assets/projects/pocket-media.svg" alt="Pocket-Media — Kotlin Jetpack Compose Android Server" width="49%" />
+  </a>
+  <a href="https://github.com/dilipk2026/VibeFlowApp">
+    <img src="./assets/projects/vibeflow-app.svg" alt="VibeFlowApp — Offline Productivity, Audio and Mini-Games Android App" width="49%" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/dilipk2026/PocketMedia">
+    <img src="./assets/projects/pocketmedia-java.svg" alt="PocketMedia — Java 17 Android Media Server v2.0.0" width="49%" />
+  </a>
+</p>
+
+### 💻 Web Apps & PWAs *(Live Demos Enabled!)*
+<p align="center">
+  <a href="https://dilipk2026.github.io/Rent/">
+    <img src="./assets/projects/rentpulse.svg" alt="RentPulse PRO — Smart Property and Electricity Management PWA" width="49%" />
+  </a>
+  <a href="https://dilipk2026.github.io/MusicToDo/">
+    <img src="./assets/projects/musictodo.svg" alt="MusicToDo — VibeFlow 3D Music Player and Todo Manager" width="49%" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://dilipk2026.github.io/Resume-and-bio-data-maker/">
+    <img src="./assets/projects/craftprofile.svg" alt="CraftProfile Studio — Resume and Biodata Builder" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://dilipk2026.github.io/Rent/">
+    <img src="https://img.shields.io/badge/Live%20Demo-RentPulse%20PRO-10F5A0?style=for-the-badge&labelColor=0B1120&logo=pwa&logoColor=white" alt="RentPulse PRO Live Demo" />
+  </a>
+  &nbsp;
+  <a href="https://dilipk2026.github.io/MusicToDo/">
+    <img src="https://img.shields.io/badge/Live%20Demo-MusicToDo-00F7FF?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" alt="MusicToDo Live Demo" />
+  </a>
+  &nbsp;
+  <a href="https://dilipk2026.github.io/Resume-and-bio-data-maker/">
+    <img src="https://img.shields.io/badge/Live%20Demo-CraftProfile%20Studio-38BDF8?style=for-the-badge&labelColor=0B1120&logo=googlechrome&logoColor=white" alt="CraftProfile Studio Live Demo" />
+  </a>
+</p>
+
+### 🛠️ IT Support & Windows Automation
+<p align="center">
+  <a href="https://github.com/dilipk2026/IT-Support-Toolkit">
+    <img src="./assets/projects/it-toolkit.svg" alt="IT-Support-Toolkit — 112 Windows Batch Scripts" width="49%" />
+  </a>
+  <a href="https://github.com/dilipk2026/Project">
+    <img src="./assets/projects/it-asset-suite.svg" alt="IT Asset Inventory Suite" width="49%" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/divider-neon.svg" alt="Animated neon divider" width="100%" />
+</p>
+
 ## 🛠️ Tech Stack
 
 <p align="center">
@@ -81,45 +141,13 @@ Hey there! I'm **Dileep Kumar** — a builder crafting practical, local-first to
   <img src="./assets/divider-neon.svg" alt="Animated neon divider" width="100%" />
 </p>
 
-## 🌟 Featured Projects
-
-### 📱 Android Applications
-| Project | Stack | What It Does |
-| --- | --- | --- |
-| [**Pocket-Media**](https://github.com/dilipk2026/Pocket-Media) | `Kotlin` · `Compose` · `Room` · `Hilt` | Turns an Android phone into a personal media & static website hosting server with HTTP 206 Range streaming, local reverse proxy, Cloudflare Quick Tunnel, and diagnostics. |
-| [**VibeFlowApp**](https://github.com/dilipk2026/VibeFlowApp) | `Java 17` · `Kotlin` · `Material 3` | All-in-one offline Android app combining task management, Pomodoro focus timers, exact alarms, offline music playback, canvas drawing, and mini-games. |
-| [**PocketMedia**](https://github.com/dilipk2026/PocketMedia) | `Java 17` · `ExoPlayer` · `Material 3` | Java edition (`v2.0.0`) of the Android media & local website server featuring RBAC, ZIP streaming, transactional DB backups, and 5 navigation hubs. |
-
-### 💻 Web Apps & PWAs
-| Project | Stack | What It Does |
-| --- | --- | --- |
-| [**Rent** *(RentPulse PRO)*](https://github.com/dilipk2026/Rent) | `JavaScript` · `PWA` · `Tesseract.js` · `Apps Script` | Smart property & electricity management PWA with Google Sheets live sync, OCR meter reading, offline support, and 1-click WhatsApp dispatch. |
-| [**MusicToDo** *(VibeFlow)*](https://github.com/dilipk2026/MusicToDo) | `JavaScript` · `HTML5` · `CSS3` · `Web Audio API` | Zero-dependency, local-first 3D Music Player and Todo Manager web app with persistent workspaces. |
-| [**Resume-and-bio-data-maker** *(CraftProfile Studio)*](https://github.com/dilipk2026/Resume-and-bio-data-maker) | `JavaScript` · `HTML5` · `CSS3` | Client-side Resume & Marriage Biodata builder with live A4 preview, multi-page overflow detection, and PDF / DOC / JSON export. |
-
-### 🛠️ IT Support & Windows Automation
-| Project | Stack | What It Does |
-| --- | --- | --- |
-| [**IT-Support-Toolkit**](https://github.com/dilipk2026/IT-Support-Toolkit) | `Batchfile` · `Windows 10/11` | Pure Batch toolkit (`v1.0.0`) with **15 categories** and **112 `.bat` scripts** covering system info, networking, Active Directory, Microsoft 365, security, diagnostics, and helpdesk tools. |
-| [**Project** *(IT Asset Inventory Suite)*](https://github.com/dilipk2026/Project) | `Batchfile` · `HTML` | System and asset inventory collector scripts for IT departments with an interactive 3D HTML guide. |
-
-<p align="center">
-  <img src="./assets/divider-neon.svg" alt="Animated neon divider" width="100%" />
-</p>
-
-## 📊 GitHub Analytics
+## 📊 Live GitHub Analytics *(Self-Hosted)*
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=dilipk2026&show_icons=true&theme=tokyonight&hide_border=true&border_radius=14&bg_color=0B1120&title_color=00F7FF&icon_color=7B2FF7&text_color=cbd5e1"
-    alt="Dileep Kumar's GitHub Stats"
-    height="172"
-  />
-  &nbsp;
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=dilipk2026&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=14&bg_color=0B1120&title_color=00F7FF&text_color=cbd5e1"
-    alt="Most Used Languages"
-    height="172"
+    src="https://raw.githubusercontent.com/dilipk2026/dilipk2026/output/github-live-stats.svg"
+    alt="Self-hosted live GitHub stats and top languages breakdown for dilipk2026"
+    width="100%"
   />
 </p>
 
