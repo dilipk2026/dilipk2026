@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Live GitHub Analytics for dilipk2026 (light)">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <linearGradient id="border-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.65"/>
+    </linearGradient>
+    <clipPath id="barClip-light">
+      <rect x="580" y="82" width="560" height="14" rx="7"/>
+    </clipPath>
+  </defs>
+
+  <rect x="4" y="4" width="1192" height="242" rx="20" fill="url(#bg-light)" stroke="url(#border-light)" stroke-width="1.6"/>
+  <circle cx="38" cy="36" r="4.5" fill="#059669">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="54" y="41" font-family="Fira Code, monospace" font-size="13" font-weight="700" letter-spacing="1.4" fill="#0284C7">LIVE GITHUB ANALYTICS // @DILIPK2026</text>
+  <text x="1140" y="41" text-anchor="end" font-family="Fira Code, monospace" font-size="11" fill="#64748B">AUTO-UPDATED: 2026-12-26 05:03 UTC</text>
+  <line x1="30" y1="56" x2="1170" y2="56" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <g transform="translate(36, 74)">
+    <rect x="0" y="0" width="154" height="68" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#0284C7" stroke-opacity="0.28"/>
+    <text x="16" y="24" font-family="Fira Code, monospace" font-size="10.5" fill="#475569">PUBLIC REPOS</text>
+    <text x="16" y="53" font-family="Segoe UI, system-ui, sans-serif" font-size="27" font-weight="800" fill="#0284C7">11</text>
+
+    <rect x="168" y="0" width="154" height="68" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#7C3AED" stroke-opacity="0.28"/>
+    <text x="184" y="24" font-family="Fira Code, monospace" font-size="10.5" fill="#475569">CODE VOLUME</text>
+    <text x="184" y="53" font-family="Segoe UI, system-ui, sans-serif" font-size="24" font-weight="800" fill="#7C3AED">3.51 MB</text>
+
+    <rect x="336" y="0" width="154" height="68" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#059669" stroke-opacity="0.28"/>
+    <text x="352" y="24" font-family="Fira Code, monospace" font-size="10.5" fill="#475569">ACTIVE SINCE</text>
+    <text x="352" y="53" font-family="Segoe UI, system-ui, sans-serif" font-size="27" font-weight="800" fill="#059669">2026</text>
+
+    <rect x="0" y="82" width="154" height="68" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#D97706" stroke-opacity="0.28"/>
+    <text x="16" y="106" font-family="Fira Code, monospace" font-size="10.5" fill="#475569">TOTAL STARS</text>
+    <text x="16" y="135" font-family="Segoe UI, system-ui, sans-serif" font-size="27" font-weight="800" fill="#D97706">0</text>
+
+    <rect x="168" y="82" width="154" height="68" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#2563EB" stroke-opacity="0.28"/>
+    <text x="184" y="106" font-family="Fira Code, monospace" font-size="10.5" fill="#475569">TOTAL FORKS</text>
+    <text x="184" y="135" font-family="Segoe UI, system-ui, sans-serif" font-size="27" font-weight="800" fill="#2563EB">0</text>
+
+    <rect x="336" y="82" width="154" height="68" rx="12" fill="#FFFFFF" fill-opacity="0.95" stroke="#DB2777" stroke-opacity="0.28"/>
+    <text x="352" y="106" font-family="Fira Code, monospace" font-size="10.5" fill="#475569">FOLLOWERS</text>
+    <text x="352" y="135" font-family="Segoe UI, system-ui, sans-serif" font-size="27" font-weight="800" fill="#DB2777">0</text>
+  </g>
+
+  <line x1="552" y1="74" x2="552" y2="224" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="580" y="74" font-family="Fira Code, monospace" font-size="11.5" letter-spacing="1.2" fill="#0F172A">TOP LANGUAGES (ALL PUBLIC REPOS)</text>
+  <rect x="580" y="82" width="560" height="14" rx="7" fill="#E2E8F0"/>
+  <g clip-path="url(#barClip-light)">
+    <rect x="580.0" y="82" width="170.1" height="14" fill="#CA8A04"/><rect x="750.1" y="82" width="146.9" height="14" fill="#D97706"/><rect x="897.0" y="82" width="83.7" height="14" fill="#059669"/><rect x="980.7" y="82" width="45.7" height="14" fill="#0284C7"/><rect x="1026.5" y="82" width="45.4" height="14" fill="#EA580C"/><rect x="1071.9" y="82" width="36.3" height="14" fill="#94A3B8"/>
+  </g>
+  <g transform="translate(580, 128)"><circle cx="6" cy="-4" r="5" fill="#CA8A04"/><text x="20" y="0" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">JavaScript</text><text x="262" y="0" text-anchor="end" font-family="Fira Code, monospace" font-size="12" fill="#475569">30.4% (1.07 MB)</text></g><g transform="translate(868, 128)"><circle cx="6" cy="-4" r="5" fill="#D97706"/><text x="20" y="0" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Java</text><text x="262" y="0" text-anchor="end" font-family="Fira Code, monospace" font-size="12" fill="#475569">26.2% (922 KB)</text></g><g transform="translate(580, 162)"><circle cx="6" cy="-4" r="5" fill="#059669"/><text x="20" y="0" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">Batchfile</text><text x="262" y="0" text-anchor="end" font-family="Fira Code, monospace" font-size="12" fill="#475569">15.0% (525 KB)</text></g><g transform="translate(868, 162)"><circle cx="6" cy="-4" r="5" fill="#0284C7"/><text x="20" y="0" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">CSS</text><text x="262" y="0" text-anchor="end" font-family="Fira Code, monospace" font-size="12" fill="#475569">8.2% (287 KB)</text></g><g transform="translate(580, 196)"><circle cx="6" cy="-4" r="5" fill="#EA580C"/><text x="20" y="0" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">HTML</text><text x="262" y="0" text-anchor="end" font-family="Fira Code, monospace" font-size="12" fill="#475569">8.1% (285 KB)</text></g><g transform="translate(868, 196)"><circle cx="6" cy="-4" r="5" fill="#94A3B8"/><text x="20" y="0" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#0F172A">PHP</text><text x="262" y="0" text-anchor="end" font-family="Fira Code, monospace" font-size="12" fill="#475569">6.5% (228 KB)</text></g>
+  <text x="580" y="223" font-family="Fira Code, monospace" font-size="10.5" fill="#64748B">SOURCE: GITHUB REST API • SELF-HOSTED VIA GITHUB ACTIONS</text>
+</svg>
